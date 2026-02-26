@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
-    "glob": "^7.1.4"
+    "glob": "^13.0.6"
   },
   "devDependencies": {},
   "scripts": {
